@@ -1,0 +1,41 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+*.manifest
+*.log
+
+# ─── Virtual Environment ─────────────────────────────────
+.venv/
+venv/
+ENV/
+env/
+
+# ─── Vosk Model (large binary, download separately) ─────
+model/
+
+# ─── IDE / Editor ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── PyInstaller ─────────────────────────────────────────
+*.exe
+*.dll
+*.pyd
+
+# ─── OS / Temp ───────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+desktop.ini
